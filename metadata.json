@@ -1,0 +1,6 @@
+{
+  "name": "ABC Real Estate Voice Agent",
+  "description": "AI-powered real estate voice calling agent with RAG property retrieval, automated lead qualification, site visit scheduling, and admin dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
